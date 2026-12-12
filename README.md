@@ -1,7 +1,5 @@
+#Promt-Doctor
 # Fine-Grained Emotion Detection Using Transformer-Based NLP
-
-**Department of Computer Science & Engineering**  
-*Final Year B.Tech Capstone Project Demonstration*
 
 [![Python Version](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0%2B-orange.svg)](https://pytorch.org/)
