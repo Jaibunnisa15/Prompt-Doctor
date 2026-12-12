@@ -1,0 +1,5 @@
+.env
+frontend/dist/
+.venv/
+__pycache__/
+*.pyc

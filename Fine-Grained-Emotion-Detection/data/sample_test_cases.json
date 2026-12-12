@@ -1,0 +1,40 @@
+{
+  "test_cases": [
+    {
+      "id": 1,
+      "text": "I am very happy because I passed my exam!",
+      "expected_emotion": "Joy",
+      "category": "Academic Success"
+    },
+    {
+      "id": 2,
+      "text": "I feel sad because I lost my favorite book.",
+      "expected_emotion": "Sadness",
+      "category": "Loss / Disappointment"
+    },
+    {
+      "id": 3,
+      "text": "I am angry about this unfair decision.",
+      "expected_emotion": "Anger",
+      "category": "Injustice / Frustration"
+    },
+    {
+      "id": 4,
+      "text": "I am scared about tomorrow's results.",
+      "expected_emotion": "Fear",
+      "category": "Anxiety / Anticipation"
+    },
+    {
+      "id": 5,
+      "text": "I love spending time with my family.",
+      "expected_emotion": "Love",
+      "category": "Affection / Warmth"
+    },
+    {
+      "id": 6,
+      "text": "Wow! I never expected this wonderful surprise.",
+      "expected_emotion": "Surprise",
+      "category": "Astonishment / Delight"
+    }
+  ]
+}
